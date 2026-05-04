@@ -1,0 +1,224 @@
+/* =============================================
+ 
+/* ---- Body & Global ---- */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  color: #222;
+  background-color: #f8f8f8;
+}
+
+/* ---- HEADER ---- */
+.site-header {
+  background-color: #2c2c2c;
+  color: #fff;
+  padding: 18px 20px;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.7em;
+  font-style: italic;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ---- NAVBAR ---- */
+.navbar {
+  background-color: #f0f0f0 !important;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+.navbar-nav .nav-link {
+  color: #1a5276 !important;
+  font-size: 0.95em;
+}
+
+.navbar-nav .nav-link:hover {
+  text-decoration: underline;
+}
+
+.navbar-nav .nav-link.active-page {
+  font-weight: bold;
+  color: #222 !important;
+  pointer-events: none;
+}
+
+/* ---- MAIN CONTENT ---- */
+.main-content {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 20px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.main-content h2 {
+  font-size: 1.25em;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* ---- FOOTER ---- */
+.site-footer {
+  background-color: #2c2c2c;
+  color: #bbb;
+  font-size: 0.82em;
+  padding: 12px 20px;
+  margin-top: 10px;
+}
+
+.site-footer p {
+  margin: 2px 0;
+}
+
+.site-footer a {
+  color: #7fb3d3;
+}
+
+/* =============================================
+   CV PAGE
+   ============================================= */
+
+/* Section card */
+.cv-card {
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  background-color: #f5f5f5;
+}
+
+.cv-card-header {
+  background-color: #e2e2e2;
+  border-bottom: 1px solid #bbb;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 4px 4px 0 0;
+}
+
+.cv-card-header h3 {
+  margin: 0;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+/* Toggle button */
+.cv-toggle-btn {
+  background: none;
+  border: 1px solid #999;
+  border-radius: 3px;
+  padding: 1px 8px;
+  cursor: pointer;
+  font-size: 0.9em;
+  color: #444;
+  background-color: #ddd;
+  line-height: 1.4;
+}
+
+.cv-toggle-btn:hover {
+  background-color: #bbb;
+}
+
+.cv-card-body {
+  padding: 10px 14px;
+}
+
+/* Circular photo - Bootstrap-style */
+.cv-photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #999;
+  float: right;
+  margin-left: 15px;
+}
+
+/* =============================================
+   SCHEDULE PAGE
+   ============================================= */
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82em;
+  margin-top: 10px;
+}
+
+.schedule-table caption {
+  font-weight: bold;
+  margin-bottom: 6px;
+  caption-side: top;
+  text-align: center;
+}
+
+.schedule-table th,
+.schedule-table td {
+  border: 1px solid #555;
+  padding: 5px 7px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.schedule-table thead th {
+  background-color: #ddd;
+  font-weight: bold;
+}
+
+/* CU Colors */
+.cu-eda  { background-color: #f0a500; color: #000; }
+.cu-twam { background-color: #c8e6c9; color: #000; }
+.cu-rc   { background-color: #f8bbd0; color: #000; }
+.cu-es   { background-color: #b3e5fc; color: #000; }
+.cu-ipc  { background-color: #9b59b6; color: #fff; }
+
+/* Responsive schedule wrapper */
+.schedule-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* =============================================
+   CONTACT FORM
+   ============================================= */
+.field-error {
+  color: #c0392b;
+  font-size: 0.85em;
+  font-style: italic;
+  display: none;
+  margin-top: 3px;
+}
+
+.field-success {
+  color: #27ae60;
+  font-size: 0.85em;
+  font-style: italic;
+  display: none;
+  margin-top: 3px;
+}
+
+/* Validation messages below submit button */
+#form-messages {
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 768px) {
+  .site-header h1 { font-size: 1.3em; }
+  .schedule-table  { font-size: 0.7em; }
+  .cv-photo        { width: 90px; height: 90px; }
+}
+
+@media (max-width: 480px) {
+  .site-header  { background-color: rgb(128, 128, 255); }
+  .site-footer  { background-color: rgb(128, 128, 255); }
+  .site-header h1 { font-size: 1.1em; }
+  .schedule-table { font-size: 0.62em; }
+  .cv-photo { display: none; }
+}

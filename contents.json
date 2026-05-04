@@ -1,0 +1,31 @@
+{
+  "nav": [
+    { "href": "index.html",    "label": "Home"     },
+    { "href": "cv.html",       "label": "CV"       },
+    { "href": "horario.html",  "label": "Schedule" },
+    { "href": "contacto.html", "label": "Contact"  }
+  ],
+  "home": {
+    "intro": "Welcome to my personal website. Here you can find biographical information, as well as updates on my current activities. I am a 2nd year Computer Engineering student at IPBeja, passionate about web technologies, software development, and continuous learning."
+  },
+  "cv": {
+    "identification": {
+      "name": "Soufiane Achouch",
+      "address": "Rua do IPBeja, Beja, Portugal",
+      "tel": "123456789",
+      "id": "28638 - Beja Identification Archive"
+    },
+    "education": "Bachelor's degree in Computer Engineering obtained in 2027 at VIKO / EIF. ",
+    "experience": "Currently a 2nd year Computer Engineering student at IPBeja / ESTIG. "
+  },
+  "schedule": {
+    "title": "Weekly Schedule - April 2026",
+    "description": "Below is my weekly schedule for April/2026, for the 2nd year of the Computer Engineering degree at IPBeja."
+  },
+  "contact": {
+    "email": "soufiane.achouch@example.com",
+    "website": "http://soufiane.achouch.pt",
+    "linkedin": "https://www.linkedin.com/in/soufiane-achouch",
+    "skype": "soufiane.achouch"
+  }
+}
